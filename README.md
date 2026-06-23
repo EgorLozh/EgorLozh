@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHMzc2I5MmdxMXNsY2MzbGt3MGh4djNpYmYwcnptbThqeG02Z3h2cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MSemvqMIRY3jMcvpd2/giphy.gif" width="900" alt="Cyberpunk pixel gif" />
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdHcybHdmM3VhazJrYmN3OWlweDYzOWM3YndoNWtvbXpqdW8zNGdqYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Basrh159dGwKY/giphy.gif" width="100%" height="240" alt="pixel banner" />
   <h1>Егор Ложкин</h1>
   <p><strong>AI / Python developer</strong> · Backend · Automation · LLM</p>
 </div>
